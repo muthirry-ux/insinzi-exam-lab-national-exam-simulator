@@ -1,0 +1,5 @@
+project_id = "intsinzi"
+
+# Our own login/session system protects the routes, so the Supabase gateway must not demand a Supabase JWT.
+[functions.api]
+verify_jwt = false
